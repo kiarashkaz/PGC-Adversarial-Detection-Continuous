@@ -1,0 +1,1 @@
+{"type": "Algorithm", "checkpoint_version": "1.1", "format": "cloudpickle", "state_file": "/home/kiarash/ray_results/attack_multiwalker_lambda_0.2/PPO/PPO_multiwalker_attacked_39498_00000_0_2024-01-09_20-06-42/checkpoint_000268/algorithm_state.pkl", "policy_ids": ["default_policy"], "ray_version": "2.5.0", "ray_commit": "586c376e0769082cb5cfa1333e8264a5fa6b73ec"}
